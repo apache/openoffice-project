@@ -1,4 +1,4 @@
-Title:     Get Involved in Apache OpenOffice
+Title:  Get Involved in Apache OpenOffice
 Notice: http://www.apache.org/licenses/LICENSE-2.0
 
 [Diese Seite in Deutsch](/get-involved-de.html)
@@ -13,7 +13,7 @@ OpenOffice is currently looking for people with the following:
 - Do you like contributing to open source projects?
 
 Come and join us in helping OpenOffice to thrive. Subscribe to the
-[volunteer mailing list](/mailing-lists.html#Volunteer-mailing-list-public)
+[volunteer mailing list](/mailing-lists.html#volunteer-mailing-list-public)
 and introduce yourself. We'll help you get started.
 
 
