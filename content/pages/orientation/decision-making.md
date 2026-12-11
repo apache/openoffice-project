@@ -1,4 +1,4 @@
-Title:     Decision Making
+Title:  Decision Making
 Notice: http://www.apache.org/licenses/LICENSE-2.0
 
 In this Orientation Module you will learn about Decision Making within the project. As with the previous Level 1 Module, if you have prior experience with an open source software project, especially one at Apache, then much of this material will already be familiar to you.
@@ -67,4 +67,4 @@ In the previous Module we read about collaboration on the mailings lists, how to
 
 Congratulations, you have completed this Module!
 
-If you have any questions or feedback on this module, please send a note to [recruitment@openoffice.apache.org](mailto:recruitment@openoffice.apache.org?subject=Comments%20on%20Decision%20Making%20Module).
+If you have any questions or feedback on this module, please send a note to [volunteer@openoffice.apache.org](mailto:volunteer@openoffice.apache.org?subject=Comments%20on%20Decision%20Making%20Module).
