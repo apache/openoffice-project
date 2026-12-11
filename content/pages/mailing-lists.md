@@ -1,4 +1,4 @@
-Title:     Mailing Lists
+Title:  Mailing Lists
 Notice: http://www.apache.org/licenses/LICENSE-2.0
 
 ## Apache OpenOffice Public Mailing Lists
@@ -14,28 +14,20 @@ Archive Policy](http://www.apache.org/foundation/public-archives.html)
 - [Using Mailing Lists](#using-mailing-lists)
 - [Participation Guidelines](#participation-guidelines)
 - [Announce Mailing List](#announce-mailing-list)
-<!-- Should no longer be used due to low mail volume, use dev@ instead
-- [API Mailing List](#api-mailing-list-public)
--->
 - [Commits Mailing List](#commits-mailing-list)
 - [Development Mailing List](#development-mailing-list-public)
 - [Documentation Mailing List](#documentation-mailing-list-public)
 - [Issues Mailing List](#issues-mailing-list)
-<!-- Should no longer be used due to low mail volume, use dev@ instead
-- [Localization Mailing List](#localization-mailing-list-public)
--->
-<!-- Should no longer be used due to low mail volume, use dev@ instead
-- [Marketing Mailing List](#marketing-mailing-list-public)
--->
-<!-- Should no longer be used due to low mail volume, use dev@ instead
-- [Native Language (non-English) Mailing Lists](#native-lang-lists)
--->
-<!-- Should no longer be used due to low mail volume, use dev@ instead
-- [Quality Assurance (QA) Mailing List](#qa-mailing-list-public)
--->
 - [Users Mailing List](#users-mailing-list-public)
 - [Volunteer Mailing List](#volunteer-mailing-list-public)
 - [Legacy OpenOffice.org Lists](#legacy-openofficeorg-lists)
+<!-- Should no longer be used due to low mail volume, use dev@ instead
+- [API Mailing List](#api-mailing-list-public)
+- [Localization Mailing List](#localization-mailing-list-public)
+- [Marketing Mailing List](#marketing-mailing-list-public)
+- [Native Language (non-English) Mailing Lists](#native-lang-lists)
+- [Quality Assurance (QA) Mailing List](#qa-mailing-list-public)
+-->
 
 ## Using Mailing Lists
 
