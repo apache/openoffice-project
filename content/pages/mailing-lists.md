@@ -13,20 +13,29 @@ Archive Policy](http://www.apache.org/foundation/public-archives.html)
 
 - [Using Mailing Lists](#using-mailing-lists)
 - [Participation Guidelines](#participation-guidelines)
-- [Users Mailing List](#users-mailing-list-public)
-- [API Mailing List](#api-mailing-list-public)
-- [Marketing Mailing List](#marketing-mailing-list-public)
 - [Announce Mailing List](#announce-mailing-list)
-- [Development Mailing List](#development-mailing-list-public)
-- [Volunteer Mailing List](#volunteer-mailing-list-public)
-- [Documentation Mailing List](#documentation-mailing-list-public)
-- [Quality Assurance (QA) Mailing List](#qa-mailing-list-public)
-- [Localization Mailing List](#localization-mailing-list-public)
+<!-- Should no longer be used due to low mail volume, use dev@ instead
+- [API Mailing List](#api-mailing-list-public)
+-->
 - [Commits Mailing List](#commits-mailing-list)
+- [Development Mailing List](#development-mailing-list-public)
+- [Documentation Mailing List](#documentation-mailing-list-public)
 - [Issues Mailing List](#issues-mailing-list)
+<!-- Should no longer be used due to low mail volume, use dev@ instead
+- [Localization Mailing List](#localization-mailing-list-public)
+-->
+<!-- Should no longer be used due to low mail volume, use dev@ instead
+- [Marketing Mailing List](#marketing-mailing-list-public)
+-->
+<!-- Should no longer be used due to low mail volume, use dev@ instead
 - [Native Language (non-English) Mailing Lists](#native-lang-lists)
+-->
+<!-- Should no longer be used due to low mail volume, use dev@ instead
+- [Quality Assurance (QA) Mailing List](#qa-mailing-list-public)
+-->
+- [Users Mailing List](#users-mailing-list-public)
+- [Volunteer Mailing List](#volunteer-mailing-list-public)
 - [Legacy OpenOffice.org Lists](#legacy-openofficeorg-lists)
-
 
 ## Using Mailing Lists
 
@@ -63,7 +72,6 @@ Each mailing list at OpenOffice has at least two human moderators. If you need
 additional help with a mailing list in any way including reporting inappropriate
 behavior, you can e-mail the list moderator at *xyz*-owner@openoffice.apache.org where
 *xyz* is a list name. Example: qa-owner@openoffice.apache.org.
-
 
 ## Participation Guidelines
 We ask all mailing list participants to observe [these conduct guidelines][1].
@@ -114,6 +122,8 @@ discussions about the product and project, etc.
 - Apache Archives: [current][47], [legacy][6]
 - Third-party Archives: [Markmail][5], [Nabble][83], [Mail Archive][71]
 
+<!-- Should be no longer used
+
 ## API Mailing List (Public)
 
 This list is for application developers and other interested in scripting, macros or
@@ -125,6 +135,9 @@ developing OpenOffice extensions.
 - Apache Archives: [current][48], [legacy][46]
 - Third-party Archives: [Markmail][45], [Mail Archive][72]
 
+-->
+<!-- Should be no longer used
+
 ## Marketing Mailing List (Public)
 
 This is where the community discusses marketing, branding, communications, event
@@ -135,6 +148,8 @@ planning and related activities.
 - Unsubscribe: [marketing-unsubscribe@openoffice.apache.org][9]
 - Apache Archives: [current][49], [legacy][11]
 - Third-party Archives: [Markmail][10], [Mail Archive][73]
+
+-->
 
 ## Announce Mailing List
 
@@ -172,6 +187,8 @@ This list is for discussing and developing the OpenOffice documentation.
 - Apache Archives: [current][60]
 - Third-party Archives: [Mail Archive][76], [Markmail][59] (incomplete)
 
+<!-- Should be no longer used
+
 ## QA Mailing List (Public)
 
 The list is for bug reports, quality assurance for release, beta tests, manual test,
@@ -185,6 +202,9 @@ e-mail) if you don't want to miss important announcements.
 - Apache Archives: [current][52], [legacy][26]
 - Third-party Archives: [Mail Archive][77], [Markmail][25] (incomplete)
 
+-->
+<!-- Should be no longer used
+
 ## Localization Mailing List (Public)
 
 The list is discussion of translation and other aspects of localization, for both
@@ -195,6 +215,8 @@ the OpenOffice product, as well as documentation and the website.
 - Unsubscribe: [L10N-unsubscribe@openoffice.apache.org][39]
 - Apache Archives: [current][53], [legacy][41]
 - Third-party Archives: [Markmail][40], [Mail Archive][78]
+
+-->
 
 ## Commits Mailing List
 
@@ -229,6 +251,8 @@ people and tries to help to find the right part. This is a low traffic list.
 - Apache Archives: [current][87]
 - Third-party Archives: [Mail Archive][81]
 
+<!-- Should be no longer used
+
 ## Native Language (non-English) Mailing Lists {#native-lang-lists}
 
 The project has several mailing lists for discussion about OpenOffice in native
@@ -236,6 +260,8 @@ The project has several mailing lists for discussion about OpenOffice in native
 
 Information about available Native Language mailing lists can be found in the page
 describing [native language resources][35].
+
+-->
 
 ## Legacy OpenOffice.org Lists
 
@@ -249,17 +275,20 @@ If you have been directed to this page from an e-mail bounce notification, the f
 guide might be useful for directing your post to an appropriate new mailing list for
 the OpenOffice project:
 
-- users@openoffice.org posts should be sent to users@openoffice.apache.org
-- discuss@openoffice.org posts should be sent to users@openoffice.apache.org
+- API related posts should be sent to dev@openoffice.apache.org
+- confidential topics should be sent to private@openoffice.apache.org
 - dev@openoffice.org posts should be sent to dev@openoffice.apache.org
-- securityteam@openoffice.org posts should be sent to security@openoffice.apache.org
-- project marketing related posts should be sent to marketing@openoffice.apache.org
-- requests to use trademarks should be sent to dev@openoffice.apache.org
-- anything of a confidential nature should be sent to private@openoffice.apache.org
-- support questions related to the OpenOffice product should go to users@openoffice.apache.org
-- website related questions should go to dev@openoffice.apache.org
-- questions on volunteering for the project should go to dev@openoffice.apache.org
+- discuss@openoffice.org posts should be sent to users@openoffice.apache.org
+- localization topics should be sent to dev@openoffice.apache.org
+- marketing related posts should be sent to dev@openoffice.apache.org
 - press queries should go to press@openoffice.apache.org
+- quality assurance topics should be sent to dev@openoffice.apache.org
+- securityteam@openoffice.org posts should be sent to security@openoffice.apache.org
+- support questions related to the OpenOffice product should go to users@openoffice.apache.org
+- trademark requests should be sent to private@openoffice.apache.org
+- users@openoffice.org posts should be sent to users@openoffice.apache.org
+- volunteering for the project should go to volunteer@openoffice.apache.org
+- website related questions should go to dev@openoffice.apache.org
 
 For any topic not covered by the above, send your post to: dev@openoffice.apache.org
 
@@ -362,4 +391,3 @@ For any topic not covered by the above, send your post to: dev@openoffice.apache
   [85]: mailto:volunteer@openoffice.apache.org
   [86]: mailto:volunteer-unsubscribe@openoffice.apache.org
   [87]: http://mail-archives.apache.org/mod_mbox/openoffice-volunteer/
-
